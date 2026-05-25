@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects Dashboard</title>
+    <style>
+        /* Giao diện nền tối phong cách Tech/Dashboard */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0e1117;
+            color: #ecf2f8;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+
+        header {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #21262d;
+            padding-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 24px;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #8b949e;
+            font-size: 14px;
+        }
+
+        /* Danh sách các ô dự án */
+        .project-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .project-card {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-2px);
+            border-color: #58a6ff;
+        }
+
+        .project-info h3 {
+            font-size: 18px;
+            color: #58a6ff;
+            margin-bottom: 6px;
+        }
+
+        .project-info p {
+            color: #8b949e;
+            font-size: 14px;
+        }
+
+        .project-status {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Nút bấm chuyển hướng */
+        .btn-visit {
+            display: inline-block;
+            background-color: #21262d;
+            color: #c9d1d9;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            border: 1px solid #30363d;
+            transition: background-color 0.2s;
+        }
+
+        .btn-visit:hover {
+            background-color: #30363d;
+            color: #ffffff;
+        }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: #2ea44f;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Dự Án Cá Nhân</h1>
+            <p>Danh sách các sản phẩm và trang web đã được deploy lên Netlify</p>
+        </header>
+
+        <div class="project-list">
+
+            <!-- DỰ ÁN 1: Bạn thay thông tin của dự án asm2ken vào đây -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>asm2ken</h3>
+                    <p>Bài tập / Trang web giới thiệu được deploy từ GitHub.</p>
+                </div>
+                <div class="project-status">
+                    <div class="status-dot"></div>
+                    <a href="https://asm2ken.netlify.app" target="_blank" class="btn-visit">Xem trang web</a>
+                </div>
+            </div>
+
+            <!-- DỰ ÁN 2: Sau này có dự án mới, bạn chỉ cần copy đoạn dưới này rồi đổi tên + link -->
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Tên Dự Án Tiếp Theo</h3>
+                    <p>Mô tả ngắn gọn về dự án mới của bạn tại đây.</p>
+                </div>
+                <div class="project-status">
+                    <div class="status-dot"></div>
+                    <a href="https://link-du-an-moi-cua-ban.netlify.app" target="_blank" class="btn-visit">Xem trang web</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
